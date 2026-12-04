@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/styles.css">    
+    <title>Home</title>
+    <script src="scripts/scripts.js" defer></script>
+
+</head>
+<body>
+    <div id="header">
+        <div id="storeHeading">
+            <img id = "booksIcon" src="images/booksIcon.png" alt="Website Logo">
+            <h1 id="storeTitle">My Book Shop</h1>
+            <div id="menuItems">
+                <ul>
+                    <li id="menuElements">
+                        <input type="image" src="images/basket.png" value="basketIcon" id="basketIcon" alt="Basket Icon">
+                        <input type="image" src="images/menuIcon.png" id="menuIcon" alt="Menu Icon">
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <nav id="navBar">
+            <h2 class="navBarElements">Home</h2>
+            <h2 class="navBarElements">About Us</h2>
+            <h2 class="navBarElements">Contact Us</h2>
+        </nav>
+        <div id="basketPreview">
+            <h2 id="basketPreviewHeading">Basket Summary</h2>
+            <ul id="basketContents">
+                <!--Basket Contents Added Dynamically in JavaScript-->
+            </ul>
+            <!--Total Price Dynamically Added by JavaScript-->
+            <h3 id="basketPreviewTotal">Total: £0.00</h3>
+            <!--Proceed to Checkout button-->
+            <button id="proceedToCheckout">Checkout</button>
+
+
+        </div>
+    </div>
+        
+    <div id="bookContainer">
+        <div class="bookTemplate">
+            <img src="images/percyJacksonLT.png" alt="Cover of Percy Jackson and The Lightning Thief" class="imgSizing">
+            <div class="bookDescription">
+                <h2>Percy Jackson and The Lightning Thief</h2>
+                <h3 class="bookPriceDisplay">£12.99</h3>
+                <p>This is the story of a twelve-year-old Percy Jackson,
+                    a student who discovers the truth of his bloodline.
+                    After battling monsters and learning the truth at his camp, 
+                    Percy is accused of stealing a pricless artifact,
+                    a theft that could ignite a war among the gods.</p>                    
+                <button class="addToBasket">Add To Basket</button>
+            </div>
+        </div>
+        <div class="bookTemplate">
+            <img src="images/harryPotterPoA.jpg" alt="Cover of Harry Potter and The Prisoner of Azkaban" class="imgSizing">
+            <div class="bookDescription">
+                <h2>Harry Potter and The Prisoner of Azkaban</h2>
+                <h3 class="bookPriceDisplay">£8.99</h3>
+                <p> Harry Potter returns to Hogwarts for his third year, only to 
+                    learn that the notorious prisoner Sirius Black has escaped from Azkaban and is 
+                    believed to be hunting him. As Dementors patrol the school and Harry uncovers 
+                    secrets about his parents' betrayal, he must confront the shocking truth about 
+                    Black's innocence and the real identity of the traitor before it's too late.</p>
+                <button class="addToBasket">Add To Basket</button>
+            </div>
+        </div>
+        <div class="bookTemplate">
+            <img src="images/noughtsAndCrosses.jpg" alt="Cover of Noughts & Crosses" class="imgSizing">
+            <div class="bookDescription">
+                <h2>Noughts & Crosses</h2>
+                <h3 class="bookPriceDisplay">£10.50</h3>
+                <p>Callum is a Nought - a second-class citizen; Sephy is a Cross.
+                     In their world, Noughts and Crosses don't mix. 
+                     Can Callum and Sephy find a way to be together?</p>
+                <button class="addToBasket">Add To Basket</button>
+            </div>
+        </div>
+        <div class="bookTemplate">
+            <img src="images/holes.jpg" alt="Cover of Holes" class="imgSizing">
+            <div class="bookDescription">
+                <h2>Holes</h2>
+                <h3 class="bookPriceDisplay">£15.00</h3>
+                <p>Stanley Yelnats' sentence is to dig hole after hole in the burning desert
+                     at a juvenile detention centre like no other. As his story unfolds, so 
+                     does that of his ancestors. Will Stanley be able to dig up the truth 
+                     before he falls victim to the family curse?</p>
+                <button class="addToBasket">Add To Basket</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

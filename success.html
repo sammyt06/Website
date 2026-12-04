@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/scripts.js" defer></script>
+</head>
+<body>
+    <div id="header">
+        <div id="storeHeading">
+            <img id = "booksIcon" src="images/booksIcon.png" alt="Website Logo">
+            <h1 id="storeTitle">My Book Shop</h1>
+            <div id="menuItems">
+                <ul>
+                    <li id="menuElements">
+                        <input type="image" src="images/menuIcon.png" id="menuIcon" alt="Menu Icon">
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <nav id="navBar">
+            <h2 class="navBarElements" id="homeButton">Home</h2>
+            <h2 class="navBarElements">About Us</h2>
+            <h2 class="navBarElements">Contact Us</h2>
+        </nav>
+    </div>
+
+    <div id="paymentSuccess">
+        <h2 id="paymentSuccessHeading">You have successfully entered your debit / credit card details</h2>
+        <hr>
+        <div id="debitCreditLine">
+            <h3 id="debitCreditHeading">Debit / Credit Card</h3>
+            <img src="images/mastercard.png" class="cardOptionImgs" alt="Mastercard logo image">
+            <h4 id="cardConfirmation"></h4>                    
+        </div>
+    </div>
+
+    <div id="basketReceipt">
+        <h2 id="basketPreviewHeading">Purchase Receipt</h2>
+        <ul id="receiptContents">
+            <!--Receipt Contents Added Dynamically in JavaScript-->
+        </ul>
+        <!--Total Price Dynamically Added by JavaScript-->
+        <h3 id="basketPreviewTotal">Total: £0.00</h3>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <script src="scripts/scripts.js" defer></script>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+    <div id="header">
+        <div id="storeHeading">
+            <img id = "booksIcon" src="images/booksIcon.png" alt="Website Logo">
+            <h1 id="storeTitle">My Book Shop</h1>
+            <div id="menuItems">
+                <ul>
+                    <li id="menuElements">
+                        <input type="image" src="images/menuIcon.png" id="menuIcon" alt="Menu Icon">
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <nav id="navBar">
+            <h2 class="navBarElements" id="homeButton">Home</h2>
+            <h2 class="navBarElements">About Us</h2>
+            <h2 class="navBarElements">Contact Us</h2>
+        </nav>
+    </div>
+    <div id="pageLayout">
+        <div id="basketSummary">
+            <h2 id="basketPreviewHeading">Basket Summary</h2>
+            <ul id="basketContents">
+                <!--Basket Contents Added Dynamically in JavaScript-->
+            </ul>
+            <!--Total Price Dynamically Added by JavaScript-->
+            <h3 id="basketPreviewTotal">Total: £0.00</h3>
+        </div>
+        <div id="paymentOptions">
+            <h2 id="paymentOptionsHeading">Payment Options</h2>
+            <hr>
+            <div id="debitCreditLine">
+                <h3 id="debitCreditHeading">Debit / Credit Card</h3>
+                <img src="images/mastercard.png" class="cardOptionImgs" alt="mastercard icon">
+                <img src="images/visa.png" class="cardOptionImgs" alt="visa icon">
+                <img src="images/americanExpress.png" class="cardOptionImgs" alt="american express icon">
+                <img src="images/discover.png" class="cardOptionImgs" alt="discover icon">                        
+            </div>
+            <form action="" id="paymentArea">
+                <div id="paymentContents">
+                    <div id="cardNumberRow">
+                        <label for="cardNumber">Card Number</label>
+                        <input type="text" name="" id="cardNumber">
+                        <br>
+                    </div>
+
+
+                    <div id="expirySelections">
+                        <label>Expiration Date:</label>
+
+                        <select name="" id="expiryMonth">
+                            <option value="" disabled selected>Month</option>
+                            <option value="1">January</option>
+                            <option value="2">Feburary</option>
+                            <option value="3">March</option>
+                            <option value="4">April</option>
+                            <option value="5">May</option>
+                            <option value="6">June</option>
+                            <option value="7">July</option>
+                            <option value="8">August</option>
+                            <option value="9">September</option>
+                            <option value="10">October</option>
+                            <option value="11">November</option>
+                            <option value="12">December</option>
+                        </select>
+                        <br>
+
+                        <select name="" id="expiryYear">
+                            <option value="" disabled selected>Year</option>
+                            <option value="2026">2026</option>
+                            <option value="2027">2027</option>
+                            <option value="2028">2028</option>
+                            <option value="2029">2029</option>
+                            <option value="2030">2030</option>
+                            <option value="2031">2031</option>
+                            <option value="2032">2032</option>
+                            <option value="2033">2033</option>
+                            <option value="2034">2034</option>
+                            <option value="2035">2035</option>
+                            <option value="2036">2036</option>                            
+                        </select>
+                        <br>
+                    </div>
+
+                    <div id="securityCodeRow">
+                        <label for="cvv">Security Code (CVV)</label>
+                        <input type="text" name="" id="cvv">
+                        <label for="cvv">[3-4 code usually on the back of your card]</label>
+                    </div>
+
+                    <button id="continuePayment">Submit Payment</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
